@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>VIP ACCESS | MUKESH BHAI CIVIL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#00e5ff;
+  --secondary:#1e3a8a;
+  --dark:#05070f;
+  --glass:rgba(255,255,255,0.08);
+}
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+
+html,body{
+  width:100%;
+  height:100%;
+  background:var(--dark);
+  color:#fff;
+  overflow:hidden;
+}
+
+/* BACKGROUND GLOW */
+.bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+}
+.glow{
+  position:absolute;
+  width:300px;
+  height:300px;
+  border-radius:50%;
+  filter:blur(100px);
+  opacity:.6;
+  animation:float 18s infinite alternate;
+}
+.glow.one{background:#00e5ff; top:-10%; left:-10%;}
+.glow.two{background:#3b82f6; bottom:-10%; right:-10%; animation-duration:24s;}
+.glow.three{background:#22d3ee; top:40%; left:30%; width:200px;height:200px;}
+
+@keyframes float{
+  from{transform:translate(0,0) scale(1);}
+  to{transform:translate(120px,120px) scale(1.2);}
+}
+
+/* MAIN */
+.container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  text-align:center;
+}
+
+/* LOGO */
+.logo{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  padding:3px;
+  background:linear-gradient(135deg,#00e5ff,#3b82f6);
+  box-shadow:0 20px 40px rgba(0,0,0,.6);
+  margin-bottom:16px;
+  animation:floatLogo 4s ease-in-out infinite;
+}
+.logo img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  background:#000;
+}
+@keyframes floatLogo{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* HEADINGS */
+h1{
+  font-size:clamp(1.8rem,7vw,2.6rem);
+  font-weight:700;
+  background:linear-gradient(90deg,#00e5ff,#3b82f6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.tag{
+  margin-top:6px;
+  letter-spacing:3px;
+  font-size:.8rem;
+  opacity:.8;
+}
+
+/* GLASS CARD */
+.card{
+  background:var(--glass);
+  backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:22px;
+  padding:24px;
+  max-width:400px;
+  width:100%;
+  margin:28px 0;
+  box-shadow:0 30px 60px rgba(0,0,0,.45);
+}
+.card p{
+  font-size:.95rem;
+  line-height:1.6;
+  opacity:.9;
+}
+
+/* STATS */
+.stats{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+  border-top:1px solid rgba(255,255,255,.15);
+  padding-top:14px;
+}
+.stat b{
+  color:var(--primary);
+  font-size:1.2rem;
+}
+.stat span{
+  font-size:.65rem;
+  opacity:.6;
+  text-transform:uppercase;
+}
+
+/* CTA */
+.cta{
+  width:100%;
+  max-width:320px;
+  padding:18px;
+  border-radius:50px;
+  background:linear-gradient(90deg,#00e5ff,#3b82f6);
+  color:#000;
+  font-weight:800;
+  letter-spacing:1px;
+  input:none;
+  text-decoration:none;
+  box-shadow:0 20px 40px rgba(0,229,255,.35);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.06);}
+  100%{transform:scale(1);}
+}
+
+/* FOOTER */
+.footer{
+  margin-top:24px;
+  font-size:.7rem;
+  opacity:.7;
+}
+.footer a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg">
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+  <div class="glow three"></div>
+</div>
+
+<div class="container">
+
+  <div class="logo">
+    <img src="https://mahakalx.sbs/wp-content/uploads/2026/02/mukkeshh.jpg" alt="VIP">
+  </div>
+
+  <h1>MUKESH BHAI CIVIL</h1>
+  <div class="tag">ELITE STRATEGY COMMUNITY</div>
+
+  <div class="card">
+    <p>
+      Join a private inner circle where precision, discipline,
+      and real-time insights create consistent winning momentum.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <b>12.4k+</b><br><span>Members</span>
+      </div>
+      <div class="stat">
+        <b>98.2%</b><br><span>Accuracy</span>
+      </div>
+      <div class="stat">
+        <b>LIVE</b><br><span>Signals</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me/+K8zT9-5DZOw2NDA1" class="cta">
+    JOIN VIP TELEGRAM
+  </a>
+
+  <div class="footer">
+    ✦ 18+ | Play Responsibly ✦<br>
+    Ads managed by
+    <a href="https://telegram.me/+TRlJl628l-FkMWE9">NEXGROWW AGENCY</a>
+  </div>
+
+</div>
+
+</body>
+</html>
